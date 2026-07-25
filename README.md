@@ -8,5 +8,11 @@ This repository contains the scripts used to evaluate the photovoltaic (PV) host
 
 The codes implement a probabilistic framework to assess the Hosting Capacity of distribution systems with high penetration of distributed energy resources (mainly photovoltaic generation). The methodology considers load and generation uncertainties and evaluates technical constraints (voltage limits, thermal limits, etc.).
 
-## Repository Structure
+## Citation
+Torres, L. F. (2026). HC_probabilistic_risk (Version 1.0) [Source code]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
 
+## License
+MIT License
+
+## Author
+L. F. Torres
