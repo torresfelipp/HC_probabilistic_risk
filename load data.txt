@@ -1,0 +1,141 @@
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+100%
+New Load.S860       Bus1=860     Phases=3 Conn=Wye   Model=1 kV= 24.900 kW=  60.0 kVAR=  48.0
+New Load.S840       Bus1=840     Phases=3 Conn=Wye   Model=5 kV= 24.900 kW=  27.0 kVAR=  21.0
+New Load.S844       Bus1=844     Phases=3 Conn=Wye   Model=2 kV= 24.900 kW= 405.0 kVAR= 315.0
+New Load.S848       Bus1=848     Phases=3 Conn=Delta Model=1 kV= 24.900 kW=  60.0 kVAR=  48.0
+New Load.S830a      Bus1=830.1.2 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=  10.0 kVAR=   5.0
+New Load.S830b      Bus1=830.2.3 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=  10.0 kVAR=   5.0
+New Load.S830c      Bus1=830.3.1 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=  25.0 kVAR=  10.0
+New Load.S888       Bus1=888     Phases=3 Conn=Delta Model=5 kV=0.48 kW=315 kVAR= 157.5
+
+
+// distributed loads connected to line mid points
+New Load.D802_806b Bus1=mid806.2   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  30   kVAR=  15
+New Load.D802_806c Bus1=mid806.3   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  25   kVAR=  14
+New Load.D808_810b Bus1=mid810.2   Phases=1 Conn=Wye   Model=5 kV= 14.376 kW=  16   kVAR=   8
+New Load.D818_820a Bus1=mid820.1   Phases=1 Conn=Wye   Model=2 kV= 14.376 kW=  34   kVAR=  17
+New Load.D820_822a Bus1=mid822.1   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW= 135   kVAR=  70
+New Load.D816_824b Bus1=mid824.2.3 Phases=1 Conn=Delta Model=5 kV= 24.900 kW=   5   kVAR=   2
+New Load.D824_826b Bus1=mid826.2   Phases=1 Conn=Wye   Model=5 kV= 14.376 kW=  40.0 kVAR=  20.0
+New Load.D824_828c Bus1=mid828.3   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=   4.0 kVAR=   2.0
+New Load.D828_830a Bus1=mid830.1   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=   7   kVAR=   3
+New Load.D854_856b Bus1=mid856.2   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=   4   kVAR=   2
+New Load.D832_858a Bus1=mid858.1.2 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=   7   kVAR=   3
+New Load.D832_858b Bus1=mid858.2.3 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=   2   kVAR=   1
+New Load.D832_858c Bus1=mid858.3.1 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=   6   kVAR=   3
+New Load.D858_864a Bus1=mid864.1   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=   2   kVAR=   1
+New Load.D858_834a Bus1=mid834.1.2 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=   4.0 kVAR=   2.0
+New Load.D858_834b Bus1=mid834.2.3 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=  15   kVAR=   8
+New Load.D858_834c Bus1=mid834.3.1 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=  13   kVAR=   7
+New Load.D834_860a Bus1=mid860.1.2 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=  16   kVAR=   8
+New Load.D834_860b Bus1=mid860.2.3 Phases=1 Conn=Delta Model=2 kV= 24.900 kW=  20.0 kVAR=  10
+New Load.D834_860c Bus1=mid860.3.1 Phases=1 Conn=Delta Model=2 kV= 24.900 kW= 110   kVAR=  55
+New Load.D860_836a Bus1=mid836.1.2 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=  30   kVAR=  15
+New Load.D860_836b Bus1=mid836.2.3 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=  10   kVAR=   6
+New Load.D860_836c Bus1=mid836.3.1 Phases=1 Conn=Delta Model=1 kV= 24.900 kW=  42   kVAR=  22
+New Load.D836_840a Bus1=mid840.1.2 Phases=1 Conn=Delta Model=5 kV= 24.900 kW=  18   kVAR=   9
+New Load.D836_840b Bus1=mid840.2.3 Phases=1 Conn=Delta Model=5 kV= 24.900 kW=  22   kVAR=  11
+New Load.D862_838b Bus1=mid838.2   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  28.0 kVAR=  14
+New Load.D842_844a Bus1=mid844.1   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=   9   kVAR=   5
+New Load.D844_846b Bus1=mid846.2   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  25   kVAR=  12
+New Load.D844_846c Bus1=mid846.3   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  20   kVAR=  11
+New Load.D846_848b Bus1=mid848.2   Phases=1 Conn=Wye   Model=1 kV= 14.376 kW=  23   kVAR=  11
+
+
+
+
+#########################################################################################################
+
+carga -30%
+// spot loads
+New Load.S860       Bus1=860     Phases=3 Conn=Wye   Model=1 kV=24.900 kW=42.0   kVAR=33.6
+New Load.S840       Bus1=840     Phases=3 Conn=Wye   Model=5 kV=24.900 kW=18.9   kVAR=14.7
+New Load.S844       Bus1=844     Phases=3 Conn=Wye   Model=2 kV=24.900 kW=283.5  kVAR=220.5
+New Load.S848       Bus1=848     Phases=3 Conn=Delta Model=1 kV=24.900 kW=42.0   kVAR=33.6
+New Load.S830a      Bus1=830.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=7.0    kVAR=3.5
+New Load.S830b      Bus1=830.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=7.0    kVAR=3.5
+New Load.S830c      Bus1=830.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=17.5   kVAR=7.0
+New Load.S888       Bus1=888     Phases=3 Conn=Delta Model=5 kV=0.48   kW=220.5  kVAR=110.25
+
+// distributed loads
+New Load.D802_806b  Bus1=mid806.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=21.0   kVAR=10.5
+New Load.D802_806c  Bus1=mid806.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=17.5   kVAR=9.8
+New Load.D808_810b  Bus1=mid810.2   Phases=1 Conn=Wye   Model=5 kV=14.376 kW=11.2   kVAR=5.6
+New Load.D818_820a  Bus1=mid820.1   Phases=1 Conn=Wye   Model=2 kV=14.376 kW=23.8   kVAR=11.9
+New Load.D820_822a  Bus1=mid822.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=94.5   kVAR=49.0
+New Load.D816_824b  Bus1=mid824.2.3 Phases=1 Conn=Delta Model=5 kV=24.900 kW=3.5    kVAR=1.4
+New Load.D824_826b  Bus1=mid826.2   Phases=1 Conn=Wye   Model=5 kV=14.376 kW=28.0   kVAR=14.0
+New Load.D824_828c  Bus1=mid828.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=2.8    kVAR=1.4
+New Load.D828_830a  Bus1=mid830.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=4.9    kVAR=2.1
+New Load.D854_856b  Bus1=mid856.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=2.8    kVAR=1.4
+New Load.D832_858a  Bus1=mid858.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=4.9    kVAR=2.1
+New Load.D832_858b  Bus1=mid858.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=1.4    kVAR=0.7
+New Load.D832_858c  Bus1=mid858.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=4.2    kVAR=2.1
+New Load.D858_864a  Bus1=mid864.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=1.4    kVAR=0.7
+New Load.D858_834a  Bus1=mid834.1.2 Phases=1 Conn=Delta Model=1 kV=24.900 kW=2.8    kVAR=1.4
+New Load.D858_834b  Bus1=mid834.2.3 Phases=1 Conn=Delta Model=1 kV=24.900 kW=10.5   kVAR=5.6
+New Load.D858_834c  Bus1=mid834.3.1 Phases=1 Conn=Delta Model=1 kV=24.900 kW=9.1    kVAR=4.9
+New Load.D834_860a  Bus1=mid860.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=11.2   kVAR=5.6
+New Load.D834_860b  Bus1=mid860.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=14.0   kVAR=7.0
+New Load.D834_860c  Bus1=mid860.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=77.0   kVAR=38.5
+New Load.D860_836a  Bus1=mid836.1.2 Phases=1 Conn=Delta Model=1 kV=24.900 kW=21.0   kVAR=10.5
+New Load.D860_836b  Bus1=mid836.2.3 Phases=1 Conn=Delta Model=1 kV=24.900 kW=7.0    kVAR=4.2
+New Load.D860_836c  Bus1=mid836.3.1 Phases=1 Conn=Delta Model=1 kV=24.900 kW=29.4   kVAR=15.4
+New Load.D836_840a  Bus1=mid840.1.2 Phases=1 Conn=Delta Model=5 kV=24.900 kW=12.6   kVAR=6.3
+New Load.D836_840b  Bus1=mid840.2.3 Phases=1 Conn=Delta Model=5 kV=24.900 kW=15.4   kVAR=7.7
+New Load.D862_838b  Bus1=mid838.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=19.6   kVAR=9.8
+New Load.D842_844a  Bus1=mid844.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=6.3    kVAR=3.5
+New Load.D844_846b  Bus1=mid846.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=17.5   kVAR=8.4
+New Load.D844_846c  Bus1=mid846.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=14.0   kVAR=7.7
+New Load.D846_848b  Bus1=mid848.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=16.1   kVAR=7.7
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+60%
+// spot loads
+New Load.S860       Bus1=860     Phases=3 Conn=Wye   Model=1 kV=24.900 kW=24.0   kVAR=19.2
+New Load.S840       Bus1=840     Phases=3 Conn=Wye   Model=5 kV=24.900 kW=10.8   kVAR=8.4
+New Load.S844       Bus1=844     Phases=3 Conn=Wye   Model=2 kV=24.900 kW=162.0  kVAR=126.0
+New Load.S848       Bus1=848     Phases=3 Conn=Delta Model=1 kV=24.900 kW=24.0   kVAR=19.2
+New Load.S830a      Bus1=830.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=4.0    kVAR=2.0
+New Load.S830b      Bus1=830.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=4.0    kVAR=2.0
+New Load.S830c      Bus1=830.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=10.0   kVAR=4.0
+New Load.S888       Bus1=888     Phases=3 Conn=Delta Model=5 kV=0.48   kW=126.0  kVAR=63.0
+
+// distributed loads
+New Load.D802_806b  Bus1=mid806.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=12.0   kVAR=6.0
+New Load.D802_806c  Bus1=mid806.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=10.0   kVAR=5.6
+New Load.D808_810b  Bus1=mid810.2   Phases=1 Conn=Wye   Model=5 kV=14.376 kW=6.4    kVAR=3.2
+New Load.D818_820a  Bus1=mid820.1   Phases=1 Conn=Wye   Model=2 kV=14.376 kW=13.6   kVAR=6.8
+New Load.D820_822a  Bus1=mid822.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=54.0   kVAR=28.0
+New Load.D816_824b  Bus1=mid824.2.3 Phases=1 Conn=Delta Model=5 kV=24.900 kW=2.0    kVAR=0.8
+New Load.D824_826b  Bus1=mid826.2   Phases=1 Conn=Wye   Model=5 kV=14.376 kW=16.0   kVAR=8.0
+New Load.D824_828c  Bus1=mid828.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=1.6    kVAR=0.8
+New Load.D828_830a  Bus1=mid830.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=2.8    kVAR=1.2
+New Load.D854_856b  Bus1=mid856.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=1.6    kVAR=0.8
+New Load.D832_858a  Bus1=mid858.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=2.8    kVAR=1.2
+New Load.D832_858b  Bus1=mid858.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=0.8    kVAR=0.4
+New Load.D832_858c  Bus1=mid858.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=2.4    kVAR=1.2
+New Load.D858_864a  Bus1=mid864.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=0.8    kVAR=0.4
+New Load.D858_834a  Bus1=mid834.1.2 Phases=1 Conn=Delta Model=1 kV=24.900 kW=1.6    kVAR=0.8
+New Load.D858_834b  Bus1=mid834.2.3 Phases=1 Conn=Delta Model=1 kV=24.900 kW=6.0    kVAR=3.2
+New Load.D858_834c  Bus1=mid834.3.1 Phases=1 Conn=Delta Model=1 kV=24.900 kW=5.2    kVAR=2.8
+New Load.D834_860a  Bus1=mid860.1.2 Phases=1 Conn=Delta Model=2 kV=24.900 kW=6.4    kVAR=3.2
+New Load.D834_860b  Bus1=mid860.2.3 Phases=1 Conn=Delta Model=2 kV=24.900 kW=8.0    kVAR=4.0
+New Load.D834_860c  Bus1=mid860.3.1 Phases=1 Conn=Delta Model=2 kV=24.900 kW=44.0   kVAR=22.0
+New Load.D860_836a  Bus1=mid836.1.2 Phases=1 Conn=Delta Model=1 kV=24.900 kW=12.0   kVAR=6.0
+New Load.D860_836b  Bus1=mid836.2.3 Phases=1 Conn=Delta Model=1 kV=24.900 kW=4.0    kVAR=2.4
+New Load.D860_836c  Bus1=mid836.3.1 Phases=1 Conn=Delta Model=1 kV=24.900 kW=16.8   kVAR=8.8
+New Load.D836_840a  Bus1=mid840.1.2 Phases=1 Conn=Delta Model=5 kV=24.900 kW=7.2    kVAR=3.6
+New Load.D836_840b  Bus1=mid840.2.3 Phases=1 Conn=Delta Model=5 kV=24.900 kW=8.8    kVAR=4.4
+New Load.D862_838b  Bus1=mid838.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=11.2   kVAR=5.6
+New Load.D842_844a  Bus1=mid844.1   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=3.6    kVAR=2.0
+New Load.D844_846b  Bus1=mid846.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=10.0   kVAR=4.8
+New Load.D844_846c  Bus1=mid846.3   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=8.0    kVAR=4.4
+New Load.D846_848b  Bus1=mid848.2   Phases=1 Conn=Wye   Model=1 kV=14.376 kW=9.2    kVAR=4.4
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////77
