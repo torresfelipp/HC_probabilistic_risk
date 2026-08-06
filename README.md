@@ -22,7 +22,7 @@ This repository contains the scripts used to evaluate the photovoltaic (PV) host
 - This code uses the classic COM interface of OpenDSS through comtypes.
 
 ## Citation
-Torres, L. F. (2026). HC_probabilistic_risk (Version 1.0) [Source code]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Torres, L. F. (2026). HC_probabilistic_risk (Version 1.0) [Source code]. Zenodo. https://doi.org/10.5281/zenodo.21828890
 
 ## License
 MIT License
